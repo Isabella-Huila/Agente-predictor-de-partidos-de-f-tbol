@@ -1,0 +1,41 @@
+# Core Dependencies
+python-dotenv
+pydantic
+pydantic-settings
+
+# LangChain & LLM
+langchain==0.1.13
+langchain-core==0.1.33
+langchain-community==0.0.29
+langchain-google-genai==0.0.11
+google-generativeai==0.4.1
+
+# Database
+sqlalchemy
+
+# Data Processing
+pandas
+numpy
+scikit-learn
+
+# Vector Store & Embeddings
+faiss-cpu
+sentence-transformers
+
+# Frontend
+streamlit
+streamlit-chat
+chainlit
+
+# Utilities
+python-json-logger
+requests
+beautifulsoup4
+
+# Testing
+pytest
+pytest-asyncio
+
+# Production
+gunicorn
+uvicorn
